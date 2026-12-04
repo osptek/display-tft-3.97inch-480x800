@@ -14,8 +14,7 @@ They are reference code; adjust pins, backlight, touch and other settings to you
 | [`esp32p4-gc9503cv-mipi`](./esp32p4-gc9503cv-mipi/) | ESP32-P4 · ESP-IDF | GC9503CV | MIPI | 显示驱动示例 / display driver demo |
 | [`esp32p4-idf5_axs15260-mipi_esp-lvgl-port_lvgl9`](./esp32p4-idf5_axs15260-mipi_esp-lvgl-port_lvgl9/) | ESP32-P4 · ESP-IDF 5 | AXS15260 | MIPI | LVGL 9 移植示例 / LVGL 9 port |
 | [`esp32p4-idf5_axs15260-mipi_esp-lvgl-port_lvgl9_ppa`](./esp32p4-idf5_axs15260-mipi_esp-lvgl-port_lvgl9_ppa/) | ESP32-P4 · ESP-IDF 5 | AXS15260 | MIPI | LVGL 9 移植示例（PPA）/ LVGL 9 port (PPA) |
-| [`esp32p4-idf6_axs15260-mipi_esp-lvgl-port_lvgl9`](./esp32p4-idf6_axs15260-mipi_esp-lvgl-port_lvgl9/) | ESP32-P4 · ESP-IDF 6 | AXS15260 | MIPI | LVGL 9 移植示例 / LVGL 9 port |
-| [`esp32p4-idf6_axs15260-mipi_esp-lvgl-port_lvgl9_ppa`](./esp32p4-idf6_axs15260-mipi_esp-lvgl-port_lvgl9_ppa/) | ESP32-P4 · ESP-IDF 6 | AXS15260 | MIPI | LVGL 9 移植示例（PPA）/ LVGL 9 port (PPA) |
 | [`esp32p4-idf6_axs15260-mipi-480x800_osptek-boot-anim_lvgl9`](./esp32p4-idf6_axs15260-mipi-480x800_osptek-boot-anim_lvgl9/) | ESP32-P4 · ESP-IDF 6 | AXS15260 | MIPI | 点屏测试 / 开机动画+防撕裂+lvgl9 / Boot animation + anti-tearing + LVGL 9 |
+| [`esp32p4-idf6_axs15260-mipi-480x800_osptek-boot-anim_lvgl9_ppa`](./esp32p4-idf6_axs15260-mipi-480x800_osptek-boot-anim_lvgl9_ppa/) | ESP32-P4 · ESP-IDF 6 | AXS15260 | MIPI | 开机动画 + LVGL 9 + PPA旋转屏幕 / Boot animation + LVGL 9 + PPA Screen Rotation |
 
 如有问题请联系技术支持。 / Contact technical support if you have questions.

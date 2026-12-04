@@ -4267,6 +4267,18 @@ CONFIG_CU_DIAGNOSTICS_COLOR_ALWAYS=y
 # end of CMake Utilities
 
 #
+# ESP-EFC codec
+#
+# default:
+CONFIG_ESP_EFC_DECODE_4X4_ONLY=y
+# default:
+CONFIG_ESP_EFC_USE_SIMD=y
+CONFIG_ESP_EFC_LVGL_WIDGET=y
+# default:
+# CONFIG_ESP_EFC_PERF_LOG is not set
+# end of ESP-EFC codec
+
+#
 # ESP LCD TOUCH
 #
 # default:
@@ -4278,9 +4290,15 @@ CONFIG_ESP_LCD_TOUCH_MAX_BUTTONS=1
 #
 # ESP LVGL PORT
 #
-# default:
-# CONFIG_LVGL_PORT_ENABLE_PPA is not set
+CONFIG_LVGL_PORT_ENABLE_PPA=y
 # end of ESP LVGL PORT
+
+#
+# mmap file support format
+#
+# default:
+CONFIG_MMAP_FILE_NAME_LENGTH=16
+# end of mmap file support format
 
 #
 # LVGL configuration
