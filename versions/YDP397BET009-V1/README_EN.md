@@ -45,8 +45,6 @@
 | ---- | ---- |
 | Datasheet | [`AXS15260_Datasheet_V0.5_20230712.pdf`](./datasheets/AXS15260_Datasheet_V0.5_20230712.pdf) |
 | Datasheet | [`YDP397BET009-V1.pdf`](./datasheets/YDP397BET009-V1.pdf) |
-| CAD file | [`YDP397BE009-V1(20260731) Model (1).pdf`](./cad/YDP397BE009-V1%2820260731%29%20Model%20%281%29.pdf) |
-| CAD file | [`YDP397BE009-V1(20260731).dwg`](./cad/YDP397BE009-V1%2820260731%29.dwg) |
 | CAD file | [`YDP397BET009-V1.dwg`](./cad/YDP397BET009-V1.dwg) |
 
 ## Repository layout
