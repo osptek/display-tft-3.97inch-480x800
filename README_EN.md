@@ -64,12 +64,22 @@ Repo id: `display-tft-3.97inch-480x800`
       <sub>AXS15260_D · RGB · Touch AXS15260_D · <a href="./versions/YDP397B006-V1/">Full docs →</a></sub>
     </td>
     <td align="center" width="50%">
+      <a href="./versions/YDP397BE009-V1/"><img alt="YDP397BE009-V1" src="./versions/YDP397BE009-V1/images/1.png" width="400" /></a>
+      <br>
+      <b>YDP397BE009-V1</b>
+      <br>
+      <sub>AXS15260D · MIPI · Touch AXS15260D · <a href="./versions/YDP397BE009-V1/">Full docs →</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <a href="./versions/YDP397BET009-V1/"><img alt="YDP397BET009-V1" src="./versions/YDP397BET009-V1/images/1.png" width="400" /></a>
       <br>
       <b>YDP397BET009-V1</b>
       <br>
       <sub>AXS15260D · MIPI · Touch AXS15260D · <a href="./versions/YDP397BET009-V1/">Full docs →</a></sub>
     </td>
+    <td></td>
   </tr>
 </table>
 
@@ -80,6 +90,7 @@ Repo id: `display-tft-3.97inch-480x800`
 | YDP397B001-V1 | GC9503CV | — | MIPI | [Full docs](./versions/YDP397B001-V1/) |
 | YDP397B005-V1 | ST7701S | — | RGB | [Full docs](./versions/YDP397B005-V1/) |
 | YDP397B006-V1 | AXS15260_D | AXS15260_D | RGB | [Full docs](./versions/YDP397B006-V1/) |
+| YDP397BE009-V1 | AXS15260D | AXS15260D | MIPI | [Full docs](./versions/YDP397BE009-V1/) |
 | YDP397BET009-V1 | AXS15260D | AXS15260D | MIPI | [Full docs](./versions/YDP397BET009-V1/) |
 
 </sub>
